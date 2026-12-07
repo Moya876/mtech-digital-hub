@@ -287,7 +287,7 @@ const Services = () => {
               <div className="p-6 border-b border-mtechGray-100">
                 <h3 className="text-lg font-semibold text-mtechGray-900">Software Testing</h3>
                 <div className="mt-4 flex items-baseline">
-                  <span className="text-3xl font-bold text-mtechGray-900">{formatPrice(15, currency)}</span>
+                  <span className="text-3xl font-bold text-mtechGray-900">{formatPrice(18, currency)}</span>
                   <span className="ml-1 text-mtechGray-500">/ hour</span>
                 </div>
                 <p className="mt-2 text-sm text-mtechGray-500">Professional QA services</p>
